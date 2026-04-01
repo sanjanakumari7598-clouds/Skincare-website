@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title> Skincare</title>
+ </head>
+   
+    <style>
+	
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+  
+    background-color: #faf9f6;
+    color: BLACK;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+header {
+    background-color: rgba(255, 255, 255, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 1rem 5%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+   
+    font-size: 1.8rem;
+    font-weight: 700;
+   
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: red;
+}
+
+.cart-icon a {
+    font-weight: bold;
+    border: 1px solid green;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    transition: all 0.3s;
+}
+
+.cart-icon a:hover {
+    background-color: blue;
+    color: white;
+}
+
+.hero {
+    height: 90vh;
+    
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1556228552-523cd00b712e?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 1rem;
+}
+
+.hero-content h1 {
+  
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+.btn-main {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background-color: white;
+    color: black;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn-main:hover {
+    transform: translateY(-3px);
+    background-color:black;
+    color: white;
+}
+
+.btn-secondary {
+    padding: 0.8rem 1.5rem;
+    background-color: black;
+    color: white;
+    border: none;
+   
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+}
+
+.btn-secondary:hover {
+    background-color: green;
+}
+
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 4rem 5%;
+    background-color: #e8e4dc;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.feature-box h3 {
+ 
+    margin-bottom: 0.5rem;
+    color: solid green;
+}
+
+.products-section {
+    padding: 5rem 10%;
+    text-align: center;
+}
+
+.products-section h2 {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: black;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+}
+
+.product-card {
+    background: white;
+    padding: 1rem;
+    border: 1px solid #eee;
+    transition: box-shadow 0.3s;
+}
+
+.product-card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.product-image {
+    height: 250px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-card h3 {
+ 
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.price {
+    font-weight: bold;
+    color:brown;
+    font-size: 1.1rem;
+}
+
+.newsletter {
+    background-color: grey;
+    color: white;
+    text-align: center;
+    padding: 5rem 1rem;
+}
+
+.newsletter h2 {
+  
+    margin-bottom: 1rem;
+}
+
+.signup-form {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.signup-form input {
+    padding: 0.8rem;
+    width: 300px;
+    border: none;
+    outline: none;
+}
+
+.signup-form button {
+    padding: 0.8rem 2rem;
+    border: none;
+    background-color: brown;
+    color: white;
+   
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.signup-form button:hover {
+    background-color: #b08968;
+}
+
+
+footer {
+    background-color: #222;
+    color: #888;
+    padding: 3rem 5%;
+    font-size: 0.9rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.footer-col h4 {
+    color: white;
+    margin-bottom: 1rem;
+
+}
+
+.footer-col ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-col ul li a:hover {
+    color: white;
+}
+
+
+@media (max-width: 767px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .features {
+        flex-direction: column;
+    }
+}
+	</style>
+<body>
+
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">GLOW UP.</div>
+            <ul class="nav-links">
+                <li><a href="https://plumgoodness.com/collections/skincare">Home</a></li>
+                <li><a href="https://plumgoodness.com/collections/skincare">Shop</a></li>
+                <li><a href="https://plumgoodness.com/search?q=about">About</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+            <div class="cart-icon">
+                <a href="#">Cart (0)</a>
+            </div>
+        </nav>
+    </header>
+
+    
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Reveal Your Natural Radiance</h1>
+            <p>100% Organic, Cruelty-Free, and Handcrafted with care.</p>
+            <a href="#shop" class="btn-main">Shop the Collection</a>
+        </div>
+    </section>
+
+  
+    <section class="features">
+        <div class="feature-box">
+            <h3>Vegan</h3>
+            <p>Plant-based ingredients only.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Sustainable</h3>
+            <p>Eco-friendly packaging.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Clinical</h3>
+            <p>Dermatologist tested.</p>
+        </div>
+    </section>
+
+    <section id="shop" class="products-section">
+        <h2>Best Sellers</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80" alt="Serum">
+                </div>
+                <h3>Vitamin C Serum</h3>
+                <p class="price">2000/-</p>
+                <button class="btn-secondary">Add to Cart</button>
+            </div>
+
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80" alt="Moisturizer">
+                </div>
+                <h3>Hydrating Cream</h3>
+                <p class="price">2000/-</p>
+                <button class="btn-secondary">Add to Cart</button>
+            </div>
+
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="data:image/jpeg;base64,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" alt="Face Oil">
+                </div>
+                <h3>Rose Hip Oil</h3>
+                <p class="price">1500/-</p>
+                <button class="btn-secondary">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+   
+    <section id="about" class="newsletter">
+        <div class="newsletter-content">
+            <h2>Join the Inner Circle</h2>
+            <p>Get 10% off your first order and skincare tips.</p>
+            <form class="signup-form">
+                <input type="email" placeholder="Enter your email">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+   
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>GLOW.</h4>
+                <p>Skincare made simple.</p>
+            </div>
+            <div class="footer-col">
+                <ul>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <p>2023 Glow Skincare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
